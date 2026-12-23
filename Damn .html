@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DANM | Property, Furniture & Building Materials, Ludhiana</title>
+<meta name="description" content="DANM is an emerging brand from Ludhiana planning luxury property, modern furniture, building materials and interior design. Coming soon.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f3f5f4;--ink:#14302b;--line:#c5cfcb;--brass:#8a6420}
+@media(prefers-color-scheme:dark){:root{--bg:#10231f;--ink:#e8efec;--line:#33504a;--brass:#d5ac5e}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Mulish,sans-serif}
+.w{max-width:960px;margin:auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+nav b{margin-right:auto;font:24px Marcellus,serif}
+a{color:inherit}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(40px,9vw,76px);max-width:12ch;margin:56px 0 16px}
+h2{font-size:32px;margin:64px 0 16px}
+h3{font-size:22px}
+p{max-width:60ch}
+.btn{display:inline-block;margin-top:24px;padding:13px 22px;border:2px solid var(--brass);font-weight:700;text-decoration:none}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:4px 32px;padding:20px 0;border-top:1px solid var(--line)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+img{width:100%;height:240px;object-fit:cover;display:block}
+.hero{height:clamp(240px,50vw,460px);margin-top:36px}
+.ph{height:240px;display:grid;place-items:center;border:1px dashed var(--line)}
+footer{margin-top:64px;padding:24px 0;border-top:1px solid var(--line)}
+.p{border:1px solid var(--line);padding:14px}.p h3{margin:10px 0}
+button{font:700 15px Mulish,sans-serif;padding:10px 14px;margin:0 6px 6px 0;background:none;color:inherit;border:2px solid var(--brass);cursor:pointer}
+button[aria-pressed=true]{background:var(--brass);color:var(--bg)}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><b>DANM</b><a href="#shop">Shop</a><a href="#cart">Cart</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+
+<header>
+<h1>Build your dream with DANM</h1>
+<p>Property, furniture, building materials and interiors from Ludhiana. Our projects are coming soon.</p>
+<a class="btn" href="https://wa.me/918699940753?text=Hello%20DANM%2C%20I%20have%20an%20enquiry">Enquire on WhatsApp</a>
+<img class="hero" alt="Modern house (reference photo)" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1400&q=75&auto=format" onerror="this.remove()">
+</header>
+
+<section id="shop"><h2>Choose what you like</h2><p>Pick a category, choose the designs you like, then send an enquiry. Photos are samples and may not match the exact type.</p><br><div id="tabs"></div><br><div class="g" id="list"></div></section>
+<section id="cart"><h2>Your enquiry list</h2><p id="items"></p><button id="send">Send enquiry on WhatsApp</button></section>
+
+<section id="services">
+<h2>What we are planning</h2>
+<div class="row"><h3>Luxury properties</h3><p>Well-designed homes and spaces, planned around comfort and quality.</p></div>
+<div class="row"><h3>Modern furniture</h3><p>Clean, contemporary pieces for homes and offices.</p></div>
+<div class="row"><h3>Building materials</h3><p>Materials for construction and finishing work.</p></div>
+<div class="row"><h3>Interior design</h3><p>Layouts, colours and furnishing ideas that suit how you live.</p></div>
+</section>
+
+<section>
+<h2>Design inspiration</h2>
+<p>These are reference photos, not DANM projects.</p><br>
+<div class="g">
+<img loading="lazy" alt="Modern villa" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700&q=75&auto=format" onerror="this.remove()">
+<img loading="lazy" alt="Living room interior" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700&q=75&auto=format" onerror="this.remove()">
+<img loading="lazy" alt="Chair and decor" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=700&q=75&auto=format" onerror="this.remove()">
+<img loading="lazy" alt="Bedroom" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700&q=75&auto=format" onerror="this.remove()">
+</div>
+</section>
+
+<section id="about">
+<h2>About the founder</h2>
+<p>DANM is an emerging brand founded by Deepak Upadhyay in Ludhiana, India. We are currently developing ideas and planning our first projects.</p>
+</section>
+
+<section id="contact">
+<h2>Contact DANM</h2>
+<p>Ludhiana, India<br>
+<a href="https://wa.me/918699940753">WhatsApp: +91 86999 40753</a><br>
+<a href="https://instagram.com/deep4k001">Instagram: @deep4k001</a></p>
+</section>
+
+<footer>© 2026 DANM. All rights reserved. This site may use Google Analytics cookies to count visits.</footer>
+</div>
+<script>
+// Put your Google Analytics ID here, e.g. "G-ABC123XYZ"
+const GA_ID="";
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments)}
+if(GA_ID){const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.append(s);gtag('js',new Date());gtag('config',GA_ID)}
+const track=(e,n)=>{if(GA_ID)gtag('event',e,{items:[{item_name:n}]})};
+// Change names and photos to your real products
+const P=[["3-seater sofa", "1555041469-a586c61ea9bc", "Sofa", "sofa-1"], ["L-shape sofa", "1493663284031-b7e3aefcae8e", "Sofa", "sofa-2"], ["Recliner sofa", "1540574163026-643ea20ade25", "Sofa", "sofa-3"], ["Sofa cum bed", "1550581190-9c1c48d21d6c", "Sofa", "sofa-4"], ["Chesterfield sofa", "1555041469-a586c61ea9bc", "Sofa", "sofa-5"], ["Wooden frame sofa", "1493663284031-b7e3aefcae8e", "Sofa", "sofa-6"], ["King size bed", "1505693416388-ac5ce068fe85", "Bed", "bed-1"], ["Queen size bed", "1522771739844-6a9f6d5f14af", "Bed", "bed-2"], ["Single bed", "1505691938895-1758d7feb511", "Bed", "bed-3"], ["Storage box bed", "1540518614846-7eded433c457", "Bed", "bed-4"], ["Upholstered bed", "1505693416388-ac5ce068fe85", "Bed", "bed-5"], ["Bunk bed", "1522771739844-6a9f6d5f14af", "Bed", "bed-6"], ["Living room", "1618221195710-dd6b41faaea6", "Interior", "interior-1"], ["Bedroom", "1586023492125-27b2c045efd7", "Interior", "interior-2"], ["Modular kitchen", "1616486338812-3dadae4b4ace", "Interior", "interior-3"], ["Wardrobe", "1519710164239-da123dc03ef4", "Interior", "interior-4"], ["False ceiling", "1618221195710-dd6b41faaea6", "Interior", "interior-5"], ["Office", "1586023492125-27b2c045efd7", "Interior", "interior-6"], ["Villa", "1600585154340-be6161a56a0c", "House", "house-1"], ["Independent house", "1600596542815-ffad4c1539a9", "House", "house-2"], ["Flat", "1512917774080-9991f1c4c750", "House", "house-3"], ["Duplex", "1564013799919-ab600027ffc6", "House", "house-4"], ["Farmhouse", "1600585154340-be6161a56a0c", "House", "house-5"], ["Shop or office space", "1600596542815-ffad4c1539a9", "House", "house-6"], ["Cement", "1504307651254-35680f356dfd", "Building material", "building-1"], ["Bricks", "1541888946425-d81bb19240f5", "Building material", "building-2"], ["Steel bars (sariya)", "1503387762-592deb58ef4e", "Building material", "building-3"], ["Sand and bajri", "1504307651254-35680f356dfd", "Building material", "building-4"], ["Floor tiles", "1541888946425-d81bb19240f5", "Building material", "building-5"], ["Paint", "1503387762-592deb58ef4e", "Building material", "building-6"]];
+let cat="Sofa";
+const load=k=>{try{return JSON.parse(localStorage[k])||[]}catch(e){return[]}};
+const S={fav:load('fav'),cart:load('cart')};
+// Own photo first (photos/bed-1.jpg), then a sample photo, then a text box
+function next(m,i){if(!m.dataset.s){m.dataset.s=1;m.src='https://images.unsplash.com/photo-'+i+'?w=600&q=75&auto=format'}else{const d=document.createElement('div');d.className='ph';d.textContent='Photo coming soon';m.replaceWith(d)}}
+function draw(){
+tabs.innerHTML=[...new Set(P.map(p=>p[2]))].map(c=>`<button data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
+list.innerHTML=P.map(([n,i,c,f],x)=>c!==cat?'':`<div class="p" data-n="${n}"><img alt="${n}" src="photos/${f}.jpg" onerror="next(this,'${i}')"><h3>${n}</h3><button data-k="fav" data-x="${x}" aria-pressed="${S.fav.includes(n)}">♥ Favourite</button><button data-k="cart" data-x="${x}" aria-pressed="${S.cart.includes(n)}">${S.cart.includes(n)?'Added':'Add to cart'}</button></div>`).join('');
+items.textContent=S.cart.join(', ')||'Nothing added yet.';
+}
+tabs.onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;draw()}};
+list.onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k,n=P[b.dataset.x][0],on=!S[k].includes(n);
+S[k]=on?[...S[k],n]:S[k].filter(v=>v!==n);try{localStorage[k]=JSON.stringify(S[k])}catch(e){}
+if(on)track(k==='fav'?'add_to_wishlist':'add_to_cart',n);draw()};
+send.onclick=()=>{if(!S.cart.length){alert('Add an item first.');return}S.cart.forEach(n=>track('enquiry_click',n));
+location.href='https://wa.me/918699940753?text='+encodeURIComponent('Hello DANM, I am interested in: '+S.cart.join(', ')+'. Favourites: '+(S.fav.join(', ')||'none'))};
+draw();
+</script>
+</body>
+</html>
